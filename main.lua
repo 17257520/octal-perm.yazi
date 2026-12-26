@@ -20,7 +20,7 @@ function M:setup()
 		if mode then
 			-- local octal = string.format("%04o", mode % 4096)
 			local octal = string.format("%03o", mode % 512)
-			spans[#spans + 1] = ui.Span(octal .. " ")
+			spans[#spans + 1] = ui.Span(octal .. " "):style(th.status.perm_read)
 		end
 
 		for i = 1, #perm do
